@@ -1,80 +1,80 @@
 {
  "spot": 7704.1299,
- "generated_at": "2026-09-25T00:01:29",
- "baseline_net_gex_b": 0.15,
- "live_net_gex_b": 0.15,
+ "generated_at": "2026-09-25T02:45:38",
+ "baseline_net_gex_b": 0.36,
+ "live_net_gex_b": 0.36,
  "delta_net_gex_b": 0.0,
  "prints_total": 11916,
  "source_label": "tape /home/dev/.hermes/data/dealer-tape.jsonl",
  "strikes": [
   {
    "strike": 7800.0,
-   "baseline_gex_b": 0.08,
-   "live_gex_b": 0.08,
-   "oi": 249236.0,
-   "delta_gex_b": 0.0
-  },
-  {
-   "strike": 7500.0,
-   "baseline_gex_b": -0.08,
-   "live_gex_b": -0.08,
-   "oi": 344581.0,
+   "baseline_gex_b": 0.1,
+   "live_gex_b": 0.1,
+   "oi": 257158.0,
    "delta_gex_b": 0.0
   },
   {
    "strike": 8000.0,
-   "baseline_gex_b": 0.08,
-   "live_gex_b": 0.08,
-   "oi": 1844194.0,
+   "baseline_gex_b": 0.09,
+   "live_gex_b": 0.09,
+   "oi": 1913349.0,
    "delta_gex_b": 0.0
   },
   {
    "strike": 7900.0,
-   "baseline_gex_b": 0.07,
-   "live_gex_b": 0.07,
-   "oi": 184369.0,
+   "baseline_gex_b": 0.09,
+   "live_gex_b": 0.09,
+   "oi": 191436.0,
    "delta_gex_b": 0.0
   },
   {
-   "strike": 7705.0,
+   "strike": 7500.0,
    "baseline_gex_b": -0.07,
    "live_gex_b": -0.07,
-   "oi": 25554.0,
+   "oi": 359747.0,
    "delta_gex_b": 0.0
   },
   {
    "strike": 8100.0,
    "baseline_gex_b": 0.07,
    "live_gex_b": 0.07,
-   "oi": 203211.0,
-   "delta_gex_b": 0.0
-  },
-  {
-   "strike": 7600.0,
-   "baseline_gex_b": -0.07,
-   "live_gex_b": -0.07,
-   "oi": 295734.0,
+   "oi": 202218.0,
    "delta_gex_b": 0.0
   },
   {
    "strike": 8050.0,
    "baseline_gex_b": 0.07,
    "live_gex_b": 0.07,
-   "oi": 145535.0,
+   "oi": 149095.0,
+   "delta_gex_b": 0.0
+  },
+  {
+   "strike": 7850.0,
+   "baseline_gex_b": 0.07,
+   "live_gex_b": 0.07,
+   "oi": 148422.0,
+   "delta_gex_b": 0.0
+  },
+  {
+   "strike": 7600.0,
+   "baseline_gex_b": -0.06,
+   "live_gex_b": -0.06,
+   "oi": 299084.0,
    "delta_gex_b": 0.0
   },
   {
    "strike": 7650.0,
    "baseline_gex_b": -0.06,
    "live_gex_b": -0.06,
-   "oi": 189422.0,
+   "oi": 194166.0,
    "delta_gex_b": 0.0
   },
   {
-   "strike": 7700.0,
+   "strike": 7750.0,
    "baseline_gex_b": 0.06,
    "live_gex_b": 0.06,
-   "oi": 379199.0,
+   "oi": 167003.0,
    "delta_gex_b": 0.0
   }
  ],
